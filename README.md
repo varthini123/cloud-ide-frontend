@@ -1,16 +1,51 @@
-# React + Vite
+# ☁ Cloud IDE
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack browser-based IDE built with React and Spring Boot.
 
-Currently, two official plugins are available:
+![Cloud IDE](https://img.shields.io/badge/React-18-blue) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5-green) ![MySQL](https://img.shields.io/badge/MySQL-8.0-orange)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- 📝 Monaco Editor (same engine as VS Code)
+- 📁 File management (create, edit, delete)
+- ▶️ Code execution (JavaScript, Python, Java)
+- 🔐 JWT Authentication (register/login)
+- 🎨 VS Code-like dark theme UI
+- 💾 Auto-save with Ctrl+S
+- 🖥 Built-in terminal output
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠 Tech Stack
 
-## Expanding the ESLint configuration
+**Frontend**
+- React 19 + Vite
+- Monaco Editor
+- Tailwind CSS
+- Axios
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Backend**
+- Java 21 + Spring Boot 3.5
+- Spring Security + JWT
+- MySQL + JPA/Hibernate
+- REST APIs
+
+## 📸 Screenshots
+
+> Login Page | Editor | Terminal Output
+
+## ⚙️ Setup
+
+### Backend
+```bash
+# Configure MySQL in application.properties
+# Run Spring Boot on port 8080
+```
+
+### Frontend
+```bash
+npm install
+npm run dev
+```
+
+## 👩‍💻 Author
+
+**Jeyavarthini** — [GitHub](https://github.com/varthini123)
